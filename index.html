@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <script>
+    const pages = {
+      1: 'gennaio', 2: 'febbraio',
+      3: 'marzoaprile', 4: 'marzoaprile',
+      5: 'maggio', 6: 'giugnoluglio',
+      7: 'giugnoluglio', 8: 'agosto',
+      9: 'settembre', 10: 'ottobre',
+      11: 'novembre', 12: 'dicembre'
+    };
+    const month = new Date().getMonth() + 1;
+    const slug = pages[month] || '';
+    const base = 'https://sites.google.com/latracciabg.it/oasi/biodiversit%C3%A0/';
+    window.location.replace(base + slug);
+  </script>
+</head>
+</html>
